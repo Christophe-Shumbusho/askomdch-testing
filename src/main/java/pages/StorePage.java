@@ -1,19 +1,15 @@
 package pages;
 
 import org.openqa.selenium.By;
-import org.openqa.selenium.JavascriptExecutor;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
 import org.openqa.selenium.interactions.Actions;
 import org.openqa.selenium.support.ui.ExpectedConditions;
-import org.openqa.selenium.support.ui.Select;
 import org.openqa.selenium.support.ui.WebDriverWait;
 import java.util.List;
-import java.util.stream.Collectors;
 
 
 import java.time.Duration;
-import java.util.List;
 import java.util.Objects;
 
 public class StorePage {
@@ -74,11 +70,6 @@ public class StorePage {
     }
 
 
-
-//    public String getSliderResultText(){
-//        return driver.findElement(By.xpath("//*[@id="main"]/div/p")).getText();
-//    }
-
     public void clickAddToCart(){
         driver.findElement(addToCart_1).click();
         driver.findElement(addToCart_2).click();
@@ -91,9 +82,6 @@ public class StorePage {
         wait.until(ExpectedConditions.elementToBeClickable(viewCart)).click();
         return new CartPage(driver);
     }
-
-
-
 
     public boolean isStorePageLoaded(){
        return  wait.until(ExpectedConditions.visibilityOfElementLocated(productList))
@@ -139,6 +127,5 @@ public class StorePage {
         driver.findElement(selectCategory).click();
         return new BrowserProductByCategories(driver);
     }
-
 
 }
