@@ -19,6 +19,7 @@ public class CartPage {
     private By qtyInput = By.cssSelector("input.qty");
 
     private By checkoutButton = By.cssSelector("a.checkout-button.button.alt.wc-forward");
+
     public CartPage(WebDriver driver){
         this.driver = driver;
         this.wait = new WebDriverWait(driver, Duration.ofSeconds(10));
@@ -68,6 +69,7 @@ public class CartPage {
         wait.until(ExpectedConditions.elementToBeClickable(checkoutButton)).click();
         return new CheckoutPage(driver);
     }
+
     public CartPage viewCartPage(){
         WebElement viewCart = driver.findElement(By.cssSelector("a[href='https://askomdch.com/cart/']"));
         wait.until(ExpectedConditions.elementToBeClickable(viewCart)).click();

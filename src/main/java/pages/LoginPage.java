@@ -18,9 +18,11 @@ public class LoginPage {
         this.driver = driver;
         this.wait = new WebDriverWait(driver, Duration.ofSeconds(10));
     }
+
     public void setEmailOrUserName(String userNameOrEmail){
         driver.findElement(emailOrPasswordField).sendKeys(userNameOrEmail);
     }
+
     public void setPasswordField(String password){
         driver.findElement(passwordField).sendKeys(password);
     }
@@ -29,6 +31,7 @@ public class LoginPage {
         return wait.until(ExpectedConditions.visibilityOfElementLocated(accountMessage)).getText();
 
     }
+
     public String getSuccessfullMessage(){
         return driver.findElement(accountMessage).getText();
 

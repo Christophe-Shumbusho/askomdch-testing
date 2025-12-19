@@ -17,6 +17,7 @@ public class ProductDetailsPage extends BaseTest {
          var cartPageTitle = firstProduct.getPageTitle();
          System.out.println(cartPageTitle);
          System.out.println(message);
+
          Assert.assertEquals(message,"VIEW CART\n" +
                 "“Anchor Bracelet” has been added to your cart.");
          Assert.assertTrue(cartPageTitle.contains("Cart"));

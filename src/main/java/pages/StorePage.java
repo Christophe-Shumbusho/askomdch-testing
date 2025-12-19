@@ -65,6 +65,7 @@ public class StorePage {
     public void clickFilterButton(){
         driver.findElement(filterButton).click();
     }
+
     public String getPriceLabel() {
         return wait.until(ExpectedConditions.visibilityOfElementLocated(price_label)).getText();
     }
@@ -75,9 +76,11 @@ public class StorePage {
         driver.findElement(addToCart_2).click();
 
     }
+
     public void clickOneItem(){
         driver.findElement(addToCart_1).click();
     }
+
     public CartPage clickViewCart(){
         wait.until(ExpectedConditions.elementToBeClickable(viewCart)).click();
         return new CartPage(driver);
@@ -92,6 +95,7 @@ public class StorePage {
         wait.until(ExpectedConditions.elementToBeClickable(firstProduct)).click();
         return new ProductDetailPage(driver);
     }
+
     public void searchProduct(String keyword) {
         WebElement input =
                 wait.until(ExpectedConditions.visibilityOfElementLocated(searchInput));
@@ -99,9 +103,11 @@ public class StorePage {
         input.sendKeys(keyword);
         driver.findElement(searchButton).click();
     }
+
     public boolean areProductsDisplayed() {
         return !wait.until(ExpectedConditions.visibilityOfAllElementsLocatedBy(productItems)).isEmpty();
     }
+
     public void openProductByName(String productName) {
         List<WebElement> productItem =
                 wait.until(ExpectedConditions.visibilityOfAllElementsLocatedBy(productItems));
@@ -119,10 +125,12 @@ public class StorePage {
 
         throw new RuntimeException("Product not found on Store page: " + productName);
     }
+
    public String getErrorMessege() {
         return Objects.requireNonNull(wait.until(ExpectedConditions.visibilityOfElementLocated(noResultsMsg)))
                 .getText();
     }
+
     public BrowserProductByCategories clickBrowser(){
         driver.findElement(selectCategory).click();
         return new BrowserProductByCategories(driver);

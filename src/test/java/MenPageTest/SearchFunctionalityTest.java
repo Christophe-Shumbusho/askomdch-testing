@@ -15,6 +15,7 @@ public class SearchFunctionalityTest extends BaseTest {
         );
        menPage.openProductByName("Red Shoes");
        String message= menPage.getErrorMessege();
+
        System.out.println(message);
     }
 }

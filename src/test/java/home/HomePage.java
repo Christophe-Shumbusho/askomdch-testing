@@ -9,6 +9,7 @@ public class HomePage extends BaseTest {
     public void testHomePage(){
         homepage.isHomePageLoaded();
         Assert.assertTrue(homepage.isHomePageLoaded(), "Home page not loaded");
+
         System.out.println(homepage.isHomePageLoaded());
     }
 

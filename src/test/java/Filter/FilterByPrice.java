@@ -12,6 +12,7 @@ public class FilterByPrice extends BaseTest {
     storePage.moveSliderButtons();
     storePage.clickFilterButton();
     String priceLable = storePage.getPriceLabel();
+
         System.out.println(priceLable);
 
     Assert.assertEquals(priceLable,"Price: $60 — $130","Price Lable it's not updated");

@@ -53,9 +53,11 @@ public class CheckoutPage {
     public Select findDropDownElement(){
         return new Select(driver.findElement(country));
     }
+
     public void placeOrder() {
         wait.until(ExpectedConditions.elementToBeClickable(By.id("place_order"))).click();
     }
+
     public String getSuccessfulMessage(){
       return wait.until(ExpectedConditions.visibilityOfElementLocated(successfulMessage))
               .getText();

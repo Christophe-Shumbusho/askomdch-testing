@@ -19,9 +19,12 @@ public class RegisterPage {
         this.driver = driver;
         this.wait = new WebDriverWait(driver, Duration.ofSeconds(10));
     }
+
     public void setUserName(String userName){
+
         driver.findElement(userNameField).sendKeys(userName);
     }
+
     public void setEmailAddress(String Email){
         driver.findElement(EmailAddress).sendKeys(Email);
 

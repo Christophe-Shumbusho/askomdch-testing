@@ -13,6 +13,7 @@ public class LoginTest extends BaseTest {
         loginForm.clickLoginButton();
         String message = loginForm.getSuccessfullMessage();
         System.out.println(message);
+
         Assert.assertEquals( message,"Hello Christokkk (not Christokkk? Log out)");
     }
 }

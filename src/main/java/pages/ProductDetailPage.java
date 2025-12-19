@@ -28,6 +28,7 @@ public class ProductDetailPage {
         return wait.until(ExpectedConditions.visibilityOfElementLocated(productTitle))
                 .isDisplayed();
     }
+
     public void clickAddToCart(){
         wait.until(ExpectedConditions.elementToBeClickable(addToCart)).click();
         wait.until(ExpectedConditions.visibilityOfElementLocated(addSuccessfulMessage)).getText();

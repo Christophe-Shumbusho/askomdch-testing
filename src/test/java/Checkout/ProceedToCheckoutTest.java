@@ -11,7 +11,6 @@ public class ProceedToCheckoutTest extends BaseTest {
        storePage.clickAddToCart();
        var viewCart = storePage.clickViewCart();
        viewCart.viewCartPage();
-       //viewCart.isCartNotEmpty();
         var checkOut = viewCart.proceedToCheckout();
        checkOut.fillBillingDetails();
        checkOut.placeOrder();

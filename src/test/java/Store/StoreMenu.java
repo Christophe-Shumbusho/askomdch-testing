@@ -11,8 +11,6 @@ public class StoreMenu extends BaseTest {
         storePage.isStorePageLoaded();
         Assert.assertTrue(storePage.isStorePageLoaded(),"Store Page is not loaded");
 
-//        storePage.clickAddToCarts();
-//        storePage.viewCarts();
 
 
     }

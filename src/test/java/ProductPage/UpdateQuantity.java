@@ -11,6 +11,7 @@ public class UpdateQuantity extends BaseTest {
         storePage.clickOneItem();
         var cart = storePage.clickViewCart();
          cart.viewCartPage();
+
         double result = cart.updateProductQuantity("3");
         Assert.assertEquals(result,105.0, "Quantity is not updated");
     }
