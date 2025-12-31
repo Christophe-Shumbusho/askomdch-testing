@@ -2,12 +2,10 @@ package pages;
 
 import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
-import org.openqa.selenium.WebElement;
 import org.openqa.selenium.support.ui.ExpectedConditions;
 import org.openqa.selenium.support.ui.WebDriverWait;
-
 import java.time.Duration;
-import java.util.List;
+
 
 
 public class ProductDetailPage {
@@ -30,6 +28,7 @@ public class ProductDetailPage {
         return wait.until(ExpectedConditions.visibilityOfElementLocated(productTitle))
                 .isDisplayed();
     }
+
     public void clickAddToCart(){
         wait.until(ExpectedConditions.elementToBeClickable(addToCart)).click();
         wait.until(ExpectedConditions.visibilityOfElementLocated(addSuccessfulMessage)).getText();

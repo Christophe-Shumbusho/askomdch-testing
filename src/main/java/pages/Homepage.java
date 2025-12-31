@@ -25,19 +25,23 @@ public class Homepage {
                 .isDisplayed();
 
     }
+
     public StorePage clickStoreMenu(){
         wait.until(ExpectedConditions.elementToBeClickable(storeMenu)).click();
         return new StorePage(driver);
     }
+
     public RegisterPage accessRegisterForm(){
         driver.findElement(By.linkText("Account")).click();
         return new RegisterPage(driver);
     }
+
     public LoginPage accessLoginForm(){
         driver.findElement(By.linkText("Account")).click();
         return new LoginPage(driver);
 
     }
+
     public StorePage clickToMenPage(){
         driver.findElement(By.linkText("Store")).click();
         return new StorePage(driver);

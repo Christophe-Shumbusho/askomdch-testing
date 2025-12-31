@@ -17,6 +17,7 @@ public class BrowserByCategoryTest extends BaseTest {
        List<String> selectedOption = browserByCategory.getSelectedOptions();
 
        System.out.println(selectedOption);
+
         Assert.assertEquals(browserByCategory.getSelectedOptions().toString(),
                 "[Men  (7)]","Selected option is not displayed");
 

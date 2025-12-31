@@ -14,6 +14,7 @@ public class BrowserProductByCategories {
     WebDriver driver;
     WebDriverWait wait;
     private By selectCategory = By.id("product_cat");
+
     public BrowserProductByCategories(WebDriver driver){
         this.driver = driver;
         this.wait = new WebDriverWait(driver, Duration.ofSeconds(10));
