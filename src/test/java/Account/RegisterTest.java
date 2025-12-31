@@ -5,7 +5,7 @@ import org.testng.annotations.Test;
 
 public class RegisterTest extends BaseTest {
     @Test
-    public void testRegisterPage(){
+    public void testCustomerCanRegister(){
      var registerPage =  homepage.accessRegisterForm();
      registerPage.setUserName("Christokkk");
      registerPage.setEmailAddress("christokkk@yopmail.com");

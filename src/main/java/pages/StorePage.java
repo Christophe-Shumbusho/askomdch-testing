@@ -36,7 +36,7 @@ public class StorePage {
 
     public StorePage(WebDriver driver){
         this.driver = driver;
-        this.wait = new WebDriverWait(driver, Duration.ofSeconds(10));
+        this.wait = new WebDriverWait(driver, Duration.ofSeconds(20));
     }
 
     public void moveSliderButtons(){
@@ -82,7 +82,8 @@ public class StorePage {
     }
 
     public CartPage clickViewCart(){
-        wait.until(ExpectedConditions.elementToBeClickable(viewCart)).click();
+        driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(10));
+        driver.findElement(viewCart).click();
         return new CartPage(driver);
     }
 

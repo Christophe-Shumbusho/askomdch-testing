@@ -33,6 +33,8 @@ public class RegisterPage {
         driver.findElement(passwordField).sendKeys(password);
     }
     public void clickRegisterButton(){
+
         driver.findElement(registerButton).click();
     }
+
 }
